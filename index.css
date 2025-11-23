@@ -1,0 +1,27 @@
+body{
+    background-image: url("./blackjack.jpg");
+    background-size: cover;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    color: white;
+    align-items: center;
+    margin-top: 20px;
+    justify-content: center;
+}
+button{
+    padding: 16px;
+    text-align: center;
+    font-size: large;
+     background-color: cyan;
+    
+    
+}
+.btn{
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+   
+
+}
